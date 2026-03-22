@@ -14,7 +14,7 @@ public class Rover_Movement : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody>();
-        //rb.freezeRotation = true; // evita rotaciones no deseadas por física
+        
     }
 
     void FixedUpdate()
@@ -22,11 +22,11 @@ public class Rover_Movement : MonoBehaviour
         horizontalInput = Input.GetAxis("Horizontal");
         verticalInput = Input.GetAxis("Vertical");
 
-        // Movimiento hacia adelante / atrás
+        // Adelante / atrás
         Vector3 movement = transform.forward * verticalInput * speed * Time.fixedDeltaTime;
         rb.MovePosition(rb.position + movement);
 
-        // Rotación derecha / izquierda
+        // Derecha / izquierda
         float rotation = horizontalInput * rotationSpeed * Time.fixedDeltaTime;
         Quaternion turnRotation = Quaternion.Euler(0f, rotation, 0f);
         rb.MoveRotation(rb.rotation * turnRotation);

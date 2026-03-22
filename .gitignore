@@ -1,20 +1,25 @@
-# Carpetas de Unity que NO se suben
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-[Mm]emoryCaptures/
-
-# Archivos del sistema
-.DS_Store
-Thumbs.db
+# Unity folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
 
 # Visual Studio / Rider
 .vs/
-.vscode/
+*.csproj
+*.sln
+*.user
+*.unityproj
 
-# Archivos temporales
-*.tmp
-*.log
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignorar layouts (tu caso específico)
+Origin_Space_Mars_Simulator/UserSettings/Layouts/
+
+# TextMesh Pro (opcional si no quieres trackearlo)
+# Origin_Space_Mars_Simulator/Assets/TextMesh Pro/
